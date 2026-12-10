@@ -1,21 +1,30 @@
-MIT License
+Copyright (c) 2026 bulbasoureth. All rights reserved.
 
-Copyright (c) 2026 bulbasoureth
+This repository contains data prepared for the NopeList apps. It has two
+parts:
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Public inspection records. The underlying inspection facts (restaurant
+   names, addresses, inspection dates, results, violation codes and
+   inspector notes) come from the government open-data portals named in
+   the "sources" field of each file. Those records remain available from
+   the original publishers under their own terms. Get them there.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. NopeList's own work. Everything NopeList adds is proprietary and is NOT
+   licensed for reuse. That includes, without limitation: the selection,
+   matching, cleaning, merging and arrangement of records; the
+   classification of each citation (the "t" field and everything in it,
+   such as problem kind, location and named foods); the file formats,
+   manifests and signatures; and any scores, tips or other interpretations
+   derived from the records.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+No license is granted to copy, redistribute, scrape, mirror, sublicense,
+or use this repository's contents, in whole or in part, in any product,
+service, app, website, dataset or machine-learning model, commercial or
+not, without prior written permission from the copyright holder. These
+files are published only so the official NopeList apps can download them.
+
+Earlier versions of this repository were published under the MIT License.
+This notice applies to the repository as of this change.
+
+THE CONTENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THEY ARE
+NOT AN OFFICIAL RECORD AND MAY BE INCOMPLETE OR OUT OF DATE.
