@@ -3,102 +3,102 @@
   "cities": [
     {
       "city": "boston",
-      "located": 4682,
-      "builtAt": "2026-12-25T16:25:07+00:00",
-      "newest": "2026-12-22",
-      "windowFrom": "2024-12-25",
-      "covers": "2024-10-22 \u2192 2026-12-22",
-      "facilities": 4994,
-      "visits": 25797,
-      "citations": 86647,
-      "bytes": 3211742,
-      "rawBytes": 22894451,
-      "sha256": "d5e3329e63c24d6c67d3412254107113c97def2376914341906759f3a71d2888",
+      "located": 4683,
+      "builtAt": "2026-12-26T15:37:59+00:00",
+      "newest": "2026-12-24",
+      "windowFrom": "2024-12-26",
+      "covers": "2024-10-22 \u2192 2026-12-24",
+      "facilities": 4995,
+      "visits": 25886,
+      "citations": 86888,
+      "bytes": 3220189,
+      "rawBytes": 22958581,
+      "sha256": "af0339067239253bedd9f5fab5ad76a764de4c990d288947d3333974b11b52ee",
       "head": {
-        "facilities": 1116,
-        "bytes": 387771,
-        "rawBytes": 1919433,
-        "sha256": "b164d146f2aefd7b8c0f5c7cd2cc54229c5d66b4d8202ab03b14cd353e417604"
+        "facilities": 1108,
+        "bytes": 383523,
+        "rawBytes": 1895526,
+        "sha256": "146e220b2fc8d5110fe6a30e65219b07263661b78ae1687fff1a29ec4383b52b"
       }
     },
     {
       "city": "burlington",
       "located": 1789,
-      "builtAt": "2026-12-25T16:26:59+00:00",
+      "builtAt": "2026-12-26T15:40:02+00:00",
       "newest": "2026-12-16",
-      "windowFrom": "2024-12-25",
+      "windowFrom": "2024-12-26",
       "covers": "2024-12-26 \u2192 2026-12-16",
       "facilities": 2674,
       "visits": 5970,
       "citations": 11651,
-      "bytes": 900720,
+      "bytes": 900719,
       "rawBytes": 4537941,
-      "sha256": "f5394987479037d44e17330d1696e2737b819e357796dd2b894ac10f79db6aa5",
+      "sha256": "6e248aa066b4790abc7b8d59ba35f06e332204175212f7450090f2b61de73605",
       "head": {
         "facilities": 1554,
-        "bytes": 323189,
+        "bytes": 323188,
         "rawBytes": 1608376,
-        "sha256": "236723943b095358ef2f38b642500032c8b280ab8ac3e056ab1165785927ee90"
+        "sha256": "4abc48cb29f75df9e8c3840adab27fa4c58c35856b49b44af9ec12ac70e20173"
       }
     },
     {
       "city": "cambridge",
       "located": 1181,
-      "builtAt": "2026-12-25T16:25:12+00:00",
+      "builtAt": "2026-12-26T15:38:06+00:00",
       "newest": "2026-11-19",
-      "windowFrom": "2024-12-25",
+      "windowFrom": "2024-12-26",
       "covers": "2022-01-21 \u2192 2026-11-19",
       "facilities": 1380,
       "visits": 1583,
       "citations": 4419,
-      "bytes": 248504,
+      "bytes": 248503,
       "rawBytes": 1302992,
-      "sha256": "245f336891ef873c4bb95844f220fd5c6397cc10a5969a945578d8ca47265355",
+      "sha256": "f708c8d5fe321d33f5f09a898a058db69b52aa7850823443dad267b66d8e2ddc",
       "head": {
         "facilities": 809,
         "bytes": 179685,
         "rawBytes": 936336,
-        "sha256": "b487a327d5f56294cf33758731498b341aabdf25cc06bd89fbedd2ea2dab7c50"
+        "sha256": "d27156743b96bd876ce226f39aad3aadaeb140c23950028c52c2524ce5527bb4"
       }
     },
     {
       "city": "camden",
       "located": 1974,
-      "builtAt": "2026-12-25T16:27:43+00:00",
+      "builtAt": "2026-12-26T15:40:47+00:00",
       "newest": "2026-12-15",
-      "windowFrom": "2024-12-25",
+      "windowFrom": "2024-12-26",
       "covers": "2024-12-26 \u2192 2026-12-15",
       "facilities": 2404,
       "visits": 4918,
       "citations": 14838,
       "bytes": 948186,
       "rawBytes": 5873839,
-      "sha256": "969a5a029ec68d79363eb8a5fd8ee680f1c72c320d3a583ac379498649693297",
+      "sha256": "e2c1daa268228f1e01df19851948d96413985c9247cb8b9e681b1d439b64c2c1",
       "head": {
         "facilities": 1575,
         "bytes": 320056,
         "rawBytes": 1996649,
-        "sha256": "935bf86a7f9907cb8bc46c79fb92215848742e3b5acd74f78b5166e26576610e"
+        "sha256": "20f9ae7cb91fd8aa55f41d89855509c98eff7c9af87f0ff8d39a0d010db742bf"
       }
     },
     {
       "city": "chicago",
       "located": 14397,
-      "builtAt": "2026-12-25T16:25:52+00:00",
+      "builtAt": "2026-12-26T15:38:37+00:00",
       "newest": "2026-12-24",
-      "windowFrom": "2024-12-25",
+      "windowFrom": "2024-12-26",
       "covers": "2024-12-26 \u2192 2026-12-24",
       "facilities": 14431,
       "visits": 35389,
       "citations": 102696,
-      "bytes": 5494467,
-      "rawBytes": 30718002,
-      "sha256": "d3a190ccfc2035cb4163c21b669c47a19c066700117ae188c55cddb6ceb8250a",
+      "bytes": 5492378,
+      "rawBytes": 30718073,
+      "sha256": "cd6e6856d7579204ad9bdc1bd8d21b008da89b860d957cb8b5eec9224cbb625d",
       "head": {
-        "facilities": 859,
-        "bytes": 386860,
-        "rawBytes": 2104477,
-        "sha256": "a4810216cda7e323f44ed4fbcfa55f77e6d4f5278ee3b85e81858ed29eca0185"
+        "facilities": 858,
+        "bytes": 386208,
+        "rawBytes": 2102129,
+        "sha256": "1e78c3e517e588af4af8870e2612dcdbbb92de5f013ea293e8bb171011c6bb65"
       }
     },
     {
@@ -143,22 +143,22 @@
     },
     {
       "city": "newyork",
-      "located": 26009,
-      "builtAt": "2026-12-25T16:26:45+00:00",
+      "located": 26017,
+      "builtAt": "2026-12-26T15:39:47+00:00",
       "newest": "2026-12-23",
-      "windowFrom": "2024-12-25",
+      "windowFrom": "2024-12-26",
       "covers": "2024-12-26 \u2192 2026-12-23",
-      "facilities": 26469,
-      "visits": 56519,
-      "citations": 178643,
-      "bytes": 1588772,
-      "rawBytes": 8478467,
-      "sha256": "5026f1d3e6419a0d405801f02547c389c3ac84ee87ab9391e5eb80ebe41fdd74",
+      "facilities": 26477,
+      "visits": 56639,
+      "citations": 178970,
+      "bytes": 1588910,
+      "rawBytes": 8483497,
+      "sha256": "813d30dfde217e0590d3e52558037263077e612a6b66fadb1b2ea596d1a976b2",
       "head": {
-        "facilities": 3765,
-        "bytes": 209228,
-        "rawBytes": 981923,
-        "sha256": "a5d946d8caad4924dbd3e9550782ea3760820380297ae0c2db0c9cfbd2223ae2"
+        "facilities": 3747,
+        "bytes": 207849,
+        "rawBytes": 976647,
+        "sha256": "1f359aac746b40f2fd2aeda056759c170f0a3062f5a9368167ccf86330ff8d66"
       }
     },
     {
