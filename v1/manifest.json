@@ -4,27 +4,27 @@
     {
       "city": "boston",
       "located": 4683,
-      "builtAt": "2026-12-28T19:56:47+00:00",
+      "builtAt": "2026-12-28T20:38:13+00:00",
       "newest": "2026-12-24",
       "windowFrom": "2024-12-28",
       "covers": "2024-10-22 \u2192 2026-12-24",
       "facilities": 4995,
       "visits": 25817,
       "citations": 86655,
-      "bytes": 3211819,
-      "rawBytes": 22904248,
-      "sha256": "b8e27ce7222097fa401c8887687fceabf5d337399a5d28af54e5e7d86c96a2de",
+      "bytes": 3211686,
+      "rawBytes": 22903211,
+      "sha256": "12ca89612a49713b7c20fd2f2eb69360db1de05a6cc2717c8faa3265c325f54b",
       "head": {
         "facilities": 1108,
-        "bytes": 383318,
+        "bytes": 383190,
         "rawBytes": 1895526,
-        "sha256": "18f0d2ef80b5e77cc70c79abc1ef0b71a4659d1a834792b3329981e3843d1073"
+        "sha256": "e8b880fcc1d33da9fa046dedbbd41a458d7c0d7379e7056cfb5fc4d9bd8b78a9"
       }
     },
     {
       "city": "burlington",
       "located": 1788,
-      "builtAt": "2026-12-28T19:58:45+00:00",
+      "builtAt": "2026-12-28T20:41:40+00:00",
       "newest": "2026-12-16",
       "windowFrom": "2024-12-28",
       "covers": "2024-12-30 \u2192 2026-12-16",
@@ -33,38 +33,38 @@
       "citations": 11577,
       "bytes": 895518,
       "rawBytes": 4510452,
-      "sha256": "6607bf67bd74f1beaa75a71d647cb8bf3bfe7e039be2bf8b6333cb0361fa539e",
+      "sha256": "57bb5ea46c1f18ceda18a047c8575516254b2beff5b13d7a5f302857d89433b1",
       "head": {
         "facilities": 1553,
         "bytes": 323067,
         "rawBytes": 1607881,
-        "sha256": "b314938724182745ded75e8a017889c1687de23f97b29a8bd0c84be73513eca7"
+        "sha256": "f1e3d562f76921b46a9a292b01e46a93af7bf58125da3fa6c4d38f3a002b72db"
       }
     },
     {
       "city": "cambridge",
       "located": 1182,
-      "builtAt": "2026-12-28T19:57:05+00:00",
+      "builtAt": "2026-12-28T20:38:18+00:00",
       "newest": "2026-11-19",
       "windowFrom": "2024-12-28",
       "covers": "2022-01-21 \u2192 2026-11-19",
       "facilities": 1381,
       "visits": 1587,
       "citations": 4437,
-      "bytes": 249259,
+      "bytes": 249260,
       "rawBytes": 1307203,
-      "sha256": "899178ac1ef3e2d056cfb18738dccbc1ac4f161f6b62b183cdca7686f4d2bcbb",
+      "sha256": "dff2f5d308c01805038e0f2254a8b5ea78adca15894e52c04a5799ee2c455091",
       "head": {
         "facilities": 810,
         "bytes": 179324,
         "rawBytes": 935958,
-        "sha256": "cd716d2e32c7ebec36e447cbb7d9db2ac6316164aea0fe6013625c5ef7fb4a00"
+        "sha256": "af9762cd93ef2ee2da8ed9ef9a718a94a517b0ee915681d7603b7f43f27b670c"
       }
     },
     {
       "city": "camden",
       "located": 1974,
-      "builtAt": "2026-12-28T19:59:42+00:00",
+      "builtAt": "2026-12-28T20:42:24+00:00",
       "newest": "2026-12-15",
       "windowFrom": "2024-12-28",
       "covers": "2024-12-28 \u2192 2026-12-15",
@@ -73,112 +73,112 @@
       "citations": 14822,
       "bytes": 947324,
       "rawBytes": 5867683,
-      "sha256": "66e7ec25654d3dc3045457d793218a21b31b283935af0f9ffb3aa3c12872a5be",
+      "sha256": "cfff58451bbcb547af295c39669da87739f589337ee81b91ab05e6c4151922c5",
       "head": {
         "facilities": 1575,
         "bytes": 320060,
         "rawBytes": 1996649,
-        "sha256": "aa039de56e0b104e9fb6f28cd365fbb1fb5ddff36273b81389389ec0cce7282f"
+        "sha256": "60475d0f957e8b42b20367aa4128cdc3fe1dbdc2927ae78ec08df174f4ea48e8"
       }
     },
     {
       "city": "chicago",
       "located": 14372,
-      "builtAt": "2026-12-28T19:57:33+00:00",
+      "builtAt": "2026-12-28T20:38:45+00:00",
       "newest": "2026-12-24",
       "windowFrom": "2024-12-28",
       "covers": "2024-12-30 \u2192 2026-12-24",
       "facilities": 14406,
       "visits": 35298,
       "citations": 102482,
-      "bytes": 5480622,
-      "rawBytes": 30650542,
-      "sha256": "09bf71fe0f08d231d1866a1e7b9e7876097deb85f9715d2008786501220d48f0",
+      "bytes": 5483111,
+      "rawBytes": 30650486,
+      "sha256": "3e77a820d58d432de03fdb5341a36014a421af82a76c61e4fb9c4eb319083e38",
       "head": {
-        "facilities": 857,
-        "bytes": 385881,
-        "rawBytes": 2100178,
-        "sha256": "90010e064f49be59e1d194eae7b6f57f6795f159c2ad72954947a6c80a6381b4"
+        "facilities": 858,
+        "bytes": 386537,
+        "rawBytes": 2102526,
+        "sha256": "02434002e0f2f1d5122ebbd1f512261740aa316479c87c3d744427f95b0a4363"
       }
     },
     {
       "city": "losangeles",
       "located": 39481,
-      "builtAt": "2026-12-21T19:44:07+00:00",
+      "builtAt": "2026-12-28T20:41:24+00:00",
       "newest": "2026-09-30",
-      "windowFrom": "2024-12-21",
+      "windowFrom": "2024-12-28",
       "covers": "2023-10-01 \u2192 2026-09-30",
       "facilities": 43087,
-      "visits": 61759,
-      "citations": 267933,
-      "bytes": 2435195,
-      "rawBytes": 13154785,
-      "sha256": "9efe82aac39bf24722d4d0581cbd5246fd0a19fdb5b377c3fe5b0362529763b5",
+      "visits": 61635,
+      "citations": 267472,
+      "bytes": 2433793,
+      "rawBytes": 13147548,
+      "sha256": "3ef5b2e10e28e20305822c8234e5ce5b52413c500cd4b40e89bc19fba473bced",
       "head": {
         "facilities": 3258,
-        "bytes": 194128,
+        "bytes": 194129,
         "rawBytes": 970180,
-        "sha256": "caf53c52eff7dd7efb6e6ce285fb035952ecb2afd46387f4a938cb54250b60bd"
+        "sha256": "43d33bdce441e1532de217d6ca7b4ea276a30ba1e7de6b089b509084803625ca"
       }
     },
     {
       "city": "miami",
-      "located": 9935,
-      "builtAt": "2026-12-21T19:43:44+00:00",
-      "newest": "2026-12-18",
-      "windowFrom": "2024-12-21",
-      "covers": "2024-07-01 \u2192 2026-12-18",
-      "facilities": 10825,
-      "visits": 39971,
-      "citations": 245922,
-      "bytes": 799863,
-      "rawBytes": 4478111,
-      "sha256": "58a204a2426fb721167be54e7132f18f5c3f91167957ce9bb4d0fffeb9be4610",
+      "located": 9940,
+      "builtAt": "2026-12-28T20:41:04+00:00",
+      "newest": "2026-12-22",
+      "windowFrom": "2024-12-28",
+      "covers": "2024-07-01 \u2192 2026-12-22",
+      "facilities": 10830,
+      "visits": 39968,
+      "citations": 245721,
+      "bytes": 800849,
+      "rawBytes": 4493776,
+      "sha256": "70fad7443e5b0c775b0523060da02037689ee00ba0ff9d5dfd7f6f5894766bcf",
       "head": {
-        "facilities": 5779,
-        "bytes": 290096,
-        "rawBytes": 1510340,
-        "sha256": "f75138883d48806801da1bae6b14851a453d7a4fb9ee4616e66573ab9091fa90"
+        "facilities": 5763,
+        "bytes": 289327,
+        "rawBytes": 1510341,
+        "sha256": "df8ffee3c55986519e1d47630edcf348d9ccee9c827d1a323efd3e573478d1c5"
       }
     },
     {
       "city": "newyork",
       "located": 26009,
-      "builtAt": "2026-12-28T19:58:30+00:00",
+      "builtAt": "2026-12-28T20:40:47+00:00",
       "newest": "2026-12-23",
       "windowFrom": "2024-12-28",
       "covers": "2024-12-30 \u2192 2026-12-23",
       "facilities": 26469,
       "visits": 56505,
       "citations": 178557,
-      "bytes": 1587308,
+      "bytes": 1587331,
       "rawBytes": 8473667,
-      "sha256": "366bae79651b42281bcd2a777bb7d870fc3ef20bf85ef3e047fc50564729b28c",
+      "sha256": "507873aa9b0272efeb1aca7ace2e99ef479e0d9c27b95e18e8d0b64067b18e50",
       "head": {
         "facilities": 3746,
-        "bytes": 207811,
+        "bytes": 207810,
         "rawBytes": 976399,
-        "sha256": "5845c806c3e90c5fe211dc53f1498720421c3c46aebb2d97c89d917fd1d955e5"
+        "sha256": "a855adc24ca341c46ce6436b54b19a2830229404adeb41089e940c1fb8e13cdd"
       }
     },
     {
       "city": "sanfrancisco",
-      "located": 6069,
-      "builtAt": "2026-12-21T19:43:40+00:00",
-      "newest": "2026-12-18",
-      "windowFrom": "2024-12-21",
-      "covers": "2024-12-23 \u2192 2026-12-18",
-      "facilities": 6136,
-      "visits": 12045,
-      "citations": 28388,
-      "bytes": 291311,
-      "rawBytes": 1845169,
-      "sha256": "5248282913fcdbc6726ae3b4828e6bb59d60fb3af6f978eeba6b27ea936753fd",
+      "located": 6053,
+      "builtAt": "2026-12-28T20:41:00+00:00",
+      "newest": "2026-12-24",
+      "windowFrom": "2024-12-28",
+      "covers": "2024-12-30 \u2192 2026-12-24",
+      "facilities": 6120,
+      "visits": 12011,
+      "citations": 28303,
+      "bytes": 289644,
+      "rawBytes": 1837057,
+      "sha256": "849644b6b23b7b4caa2ede2d075098b6c6dc2792e23ea021d458ac8d9a983bc3",
       "head": {
-        "facilities": 2835,
-        "bytes": 128377,
-        "rawBytes": 759260,
-        "sha256": "27f4a873f5e6420a7ab06ba6ef4f62189879259343f6a3664665900fbbd7439b"
+        "facilities": 2820,
+        "bytes": 127465,
+        "rawBytes": 754048,
+        "sha256": "b8670d3246253b7db95846af892b80472c6321e85a2b66fa9568a5820ee86013"
       }
     }
   ]
